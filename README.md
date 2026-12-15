@@ -2,8 +2,8 @@
 
 # 안녕하세요, RadarCat입니다 🎮
 
-[![YouTube](assets/youtube.svg)](https://www.youtube.com/@radarcatgg)
-[![Instagram](assets/instagram.svg)](https://www.instagram.com/radarcat.official)
+[![YouTube](https://raw.githubusercontent.com/minsu920109-hub/minsu920109-hub/main/assets/youtube.png)](https://www.youtube.com/@radarcatgg)
+[![Instagram](https://raw.githubusercontent.com/minsu920109-hub/minsu920109-hub/main/assets/instagram.png)](https://www.instagram.com/radarcat.official)
 
 **한국어** · [English](#english) · [日本語](#japanese) · [Tiếng Việt](#vietnamese) · [中文](#chinese) · [Português](#portuguese) · [Español](#spanish) · [Français](#french) · [Deutsch](#german) · [Русский](#russian) · [Indonesia](#indonesian) · [العربية](#arabic)
 
