@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://minsu920109-hub.github.io/assets/badges/radarcat-mascot.png" width="180" alt="RadarCat 마스코트">
+
 # 안녕하세요, RadarCat입니다 🎮
 
 [![YouTube](https://minsu920109-hub.github.io/assets/badges/youtube.png)](https://www.youtube.com/@radarcatgg)
