@@ -29,8 +29,15 @@
 - 매일 게임 영상 업로드 준비
 - 인디게임 개발 기록 남기기
 
+### 📡 상품 레이더
+- 쓸 만한 상품을 레이더로 잡아 가격·스펙·비교를 정리합니다
+- 상품 비교 블로그: https://radarcat.tistory.com
+- 광고 포함 · 쿠팡 파트너스
+
 ### 🔗 링크
 - 스튜디오 홈: https://minsu920109-hub.github.io/
+- Instagram: https://www.instagram.com/radarcat.official
+- 상품 비교 블로그: https://radarcat.tistory.com
 
 ---
 
