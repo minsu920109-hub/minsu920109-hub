@@ -48,12 +48,12 @@
 I run a channel that captures the best moments from games in short, punchy videos, and I make games myself.
 
 ### 🎬 Content
-- **LoL highlight shorts**, teamfights and comeback plays, cut short
+- **LoL highlight shorts**, teamfights and comeback plays in bite-sized clips
 - Channels: [@radarcatgg](https://www.youtube.com/@radarcatgg) · [Instagram](https://www.instagram.com/radarcat.official)
 
 ### 🛠️ In progress
-- **Exam Hall 7 (제7시험장)**, an indie game I'm building
-- **Nyang Glass (냥글라스)**, a project in development
+- **Exam Hall 7**, an indie game I'm building
+- **Nyang Glass**, a project in development
 
 ### 📌 These days
 - Prepping daily game video uploads
@@ -75,8 +75,8 @@ I run a channel that captures the best moments from games in short, punchy video
 - チャンネル: [@radarcatgg](https://www.youtube.com/@radarcatgg) · [Instagram](https://www.instagram.com/radarcat.official)
 
 ### 🛠️ 制作中
-- **第7試験場（제7시험장）**, 自主制作中のインディーゲーム
-- **ニャングラス（냥글라스）**, 開発中のプロジェクト
+- **第7試験場**, 自主制作中のインディーゲーム
+- **ニャングラス**, 開発中のプロジェクト
 
 ### 📌 最近やっていること
 - 毎日のゲーム動画アップロード準備
@@ -98,8 +98,8 @@ Tôi vận hành một kênh chuyên cắt gọn những khoảnh khắc hay nh�
 - Kênh: [@radarcatgg](https://www.youtube.com/@radarcatgg) · [Instagram](https://www.instagram.com/radarcat.official)
 
 ### 🛠️ Đang làm
-- **Phòng Thi Số 7 (제7시험장)**, game indie tôi đang tự phát triển
-- **Nyang Glass (냥글라스)**, dự án đang trong quá trình phát triển
+- **Phòng Thi Số 7**, game indie tôi đang tự phát triển
+- **Nyang Glass**, dự án đang trong quá trình phát triển
 
 ### 📌 Dạo này
 - Chuẩn bị đăng video game hằng ngày
@@ -114,22 +114,22 @@ Tôi vận hành một kênh chuyên cắt gọn những khoảnh khắc hay nh�
 
 ## 中文
 
-我经营一个把游戏精彩瞬间剪成短片的频道，也自己制作游戏。
+我經營一個把遊戲精彩瞬間剪成短片的頻道，也自己製作遊戲。
 
-### 🎬 内容
-- **LoL 精彩短片**, 团战与翻盘瞬间，短小精悍
-- 频道: [@radarcatgg](https://www.youtube.com/@radarcatgg) · [Instagram](https://www.instagram.com/radarcat.official)
+### 🎬 內容
+- **LoL 精華短片**，團戰與逆轉瞬間，節奏明快
+- 頻道: [@radarcatgg](https://www.youtube.com/@radarcatgg) · [Instagram](https://www.instagram.com/radarcat.official)
 
-### 🛠️ 制作中
-- **第七考场（제7시험장）**, 自主开发的独立游戏
-- **Nyang Glass（냥글라스）**, 开发中的项目
+### 🛠️ 開發中
+- **第七試驗場**, 自主開發的獨立遊戲
+- **Nyang Glass**, 開發中的專案
 
 ### 📌 最近在做
-- 准备每天上传游戏视频
-- 记录独立游戏开发过程
+- 準備每天上傳遊戲影片
+- 記錄獨立遊戲開發過程
 
-### 🔗 链接
-- 工作室主页: https://minsu920109-hub.github.io/
+### 🔗 連結
+- 工作室首頁: https://minsu920109-hub.github.io/
 
 ---
 
@@ -144,8 +144,8 @@ Mantenho um canal que transforma os melhores momentos dos jogos em vídeos curto
 - Canais: [@radarcatgg](https://www.youtube.com/@radarcatgg) · [Instagram](https://www.instagram.com/radarcat.official)
 
 ### 🛠️ Em produção
-- **Sala de Exame 7 (제7시험장)**, um jogo indie que estou desenvolvendo
-- **Nyang Glass (냥글라스)**, projeto em desenvolvimento
+- **Sala de Exame 7**, um jogo indie que estou desenvolvendo
+- **Nyang Glass**, projeto em desenvolvimento
 
 ### 📌 Ultimamente
 - Preparando uploads diários de vídeos de jogos
@@ -160,15 +160,15 @@ Mantenho um canal que transforma os melhores momentos dos jogos em vídeos curto
 
 ## Español
 
-Llevo un canal que resume los mejores momentos de los videojuegos en vídeos cortos y directos, y también desarrollo juegos.
+Tengo un canal donde subo los mejores momentos de los videojuegos en vídeos cortos y directos, y también desarrollo juegos.
 
 ### 🎬 Contenido
-- **Shorts de highlights de LoL**, teamfights y remontadas, en formato corto
+- **Shorts con los mejores momentos de LoL**: teamfights y épicas remontadas
 - Canales: [@radarcatgg](https://www.youtube.com/@radarcatgg) · [Instagram](https://www.instagram.com/radarcat.official)
 
 ### 🛠️ En desarrollo
-- **Sala de Examen 7 (제7시험장)**, un juego indie que estoy creando
-- **Nyang Glass (냥글라스)**, proyecto en desarrollo
+- **Sala de Examen 7**, un juego indie que estoy creando
+- **Nyang Glass**, proyecto en desarrollo
 
 ### 📌 Últimamente
 - Preparando subidas diarias de vídeos de juegos
@@ -190,8 +190,8 @@ J'anime une chaîne qui condense les meilleurs moments de jeux en vidéos courte
 - Chaînes : [@radarcatgg](https://www.youtube.com/@radarcatgg) · [Instagram](https://www.instagram.com/radarcat.official)
 
 ### 🛠️ En cours
-- **Salle d'examen 7 (제7시험장)**, un jeu indépendant que je développe
-- **Nyang Glass (냥글라스)**, projet en développement
+- **Salle d'examen 7**, un jeu indépendant que je développe
+- **Nyang Glass**, projet en développement
 
 ### 📌 En ce moment
 - Préparation des mises en ligne quotidiennes de vidéos de jeux
@@ -213,8 +213,8 @@ Ich betreibe einen Kanal, der die besten Spielmomente in kurzen, knackigen Video
 - Kanäle: [@radarcatgg](https://www.youtube.com/@radarcatgg) · [Instagram](https://www.instagram.com/radarcat.official)
 
 ### 🛠️ In Arbeit
-- **Prüfungssaal 7 (제7시험장)**, ein Indie-Spiel, das ich entwickle
-- **Nyang Glass (냥글라스)**, Projekt in Entwicklung
+- **Prüfungssaal 7**, ein Indie-Spiel, das ich entwickle
+- **Nyang Glass**, Projekt in Entwicklung
 
 ### 📌 Zurzeit
 - Tägliche Uploads von Spielvideos vorbereiten
@@ -236,8 +236,8 @@ Ich betreibe einen Kanal, der die besten Spielmomente in kurzen, knackigen Video
 - Каналы: [@radarcatgg](https://www.youtube.com/@radarcatgg) · [Instagram](https://www.instagram.com/radarcat.official)
 
 ### 🛠️ В разработке
-- **Экзаменационный зал 7 (제7시험장)**, инди-игра, которую я делаю
-- **Nyang Glass (냥글라스)**, проект в разработке
+- **Экзаменационный зал 7**, инди-игра, которую я делаю
+- **Nyang Glass**, проект в разработке
 
 ### 📌 Сейчас
 - Готовлю ежедневные загрузки игровых видео
@@ -255,12 +255,12 @@ Ich betreibe einen Kanal, der die besten Spielmomente in kurzen, knackigen Video
 Saya mengelola kanal yang merangkum momen terbaik dari game menjadi video pendek dan padat, dan saya juga membuat game sendiri.
 
 ### 🎬 Konten
-- **Shorts highlight LoL**, teamfight dan comeback, dipotong singkat
+- **Shorts highlight LoL**, teamfight dan comeback, dirangkum secara ringkas
 - Kanal: [@radarcatgg](https://www.youtube.com/@radarcatgg) · [Instagram](https://www.instagram.com/radarcat.official)
 
 ### 🛠️ Sedang dikerjakan
-- **Ruang Ujian 7 (제7시험장)**, game indie yang sedang saya buat
-- **Nyang Glass (냥글라스)**, proyek dalam pengembangan
+- **Ruang Ujian 7**, game indie yang sedang saya buat
+- **Nyang Glass**, proyek dalam pengembangan
 
 ### 📌 Belakangan ini
 - Menyiapkan unggahan video game setiap hari
@@ -279,15 +279,15 @@ Saya mengelola kanal yang merangkum momen terbaik dari game menjadi video pendek
 
 ### 🎬 المحتوى
 - **مقاطع هايلايت LoL**, معارك الفرق والريمونتادا بصيغة قصيرة
-- القنوات: [@radarcatgg](https://www.youtube.com/@radarcatgg) · [Instagram](https://www.instagram.com/radarcat.official)
+- روابط: [@radarcatgg](https://www.youtube.com/@radarcatgg) · [Instagram](https://www.instagram.com/radarcat.official)
 
 ### 🛠️ قيد التطوير
-- **قاعة الاختبار 7 (제7시험장)**, لعبة إندي أطوّرها بنفسي
-- **Nyang Glass (냥글라스)**, مشروع قيد التطوير
+- **قاعة الاختبار 7**, لعبة إندي أطوّرها بنفسي
+- **Nyang Glass**, مشروع قيد التطوير
 
 ### 📌 هذه الأيام
 - التحضير لرفع فيديوهات الألعاب يومياً
 - تدوين تقدم تطوير لعبة الإندي
 
 ### 🔗 روابط
-- موقع الاستوديو: https://minsu920109-hub.github.io/
+- رابط الاستوديو: https://minsu920109-hub.github.io/
